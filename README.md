@@ -2,6 +2,7 @@
 
 A first-person 3D interactive memory museum built with React, Three.js, React Three Fiber, and Tailwind CSS. Walk smoothly through six connected rooms in the browser, view framed memories, celebrate at a rotating multi-tier cake with synchronized audio, open interactive gift boxes and a popup stationery note, watch a showcase video, and listen to a persistent vintage gramophone playlist.
 
+> **Live Demo:** [https://birthday-museum1.netlify.app](https://birthday-museum1.netlify.app)  
 > **Demo Passcode:** `1234`  
 > **First-person view only:** The camera acts as the visitor's eyes with a deterministic circle-vs-box/circle collision cylinder (`CollisionWorld.ts`), smooth head-bob (optional), and zero avatar model.
 
